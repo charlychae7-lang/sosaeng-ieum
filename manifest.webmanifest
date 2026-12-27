@@ -1,0 +1,30 @@
+{
+ "name": "소생 이음",
+ "short_name": "소생 이음",
+ "description": "이웃과 함께 사고, 걷고, 돕는 소생커뮤니티의 시범용 앱",
+ "lang": "ko",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0d5a44",
+ "theme_color": "#0d5a44",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
